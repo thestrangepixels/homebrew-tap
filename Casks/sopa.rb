@@ -32,7 +32,8 @@ cask "sopa" do
     end
   end
 
-  uninstall signal: ["TERM", "co.strangepixels.dictado"]
+  uninstall signal:     ["TERM", "co.strangepixels.dictado"],
+            on_upgrade: :signal
 
   zap trash: "~/Library/Application Support/Dictado"
 
