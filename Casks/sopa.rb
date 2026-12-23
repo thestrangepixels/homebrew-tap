@@ -1,6 +1,6 @@
 cask "sopa" do
-  version "0.3.0"
-  sha256 "033a1fe237e0ec7c1f18aab5d858306da7066a79c04e63e522641b4f012659f1"
+  version "0.3.1"
+  sha256 "eb3a53bcecfa7f5659f1fd8ce6bf7b9d43bb65ce0ceab6539731caaa8ec85e5e"
 
   url "https://github.com/thestrangepixels/homebrew-tap/releases/download/sopa-#{version}/Sopa.zip"
   name "Sopa"
