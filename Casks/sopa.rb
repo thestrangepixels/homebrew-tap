@@ -39,5 +39,6 @@ cask "sopa" do
 
   caveats <<~EOS
     Abre Sopa desde Aplicaciones. La primera vez, dale permiso de Micrófono y de Accesibilidad.
+    Sopa dicta con la tecla Fn: al abrirla, deja la acción de Fn de macOS en «No hacer nada».
   EOS
 end
