@@ -30,13 +30,15 @@ cask "sopa" do
            "Library/Application Support/Dictado/models/parakeet-ultra-Q8_0.gguf",
            target_base: :home
     end
+
+    run "/usr/bin/open", args: ["-g", "{{appdir}}/Sopa.app"], must_succeed: false
   end
 
-  uninstall quit: "co.strangepixels.dictado"
+  uninstall signal: ["TERM", "co.strangepixels.dictado"]
 
   zap trash: "~/Library/Application Support/Dictado"
 
   caveats <<~EOS
-    Abre Sopa desde Aplicaciones y dale permiso de Micrófono y de Accesibilidad.
+    Sopa ya está abierta en la barra de menús. Dale permiso de Micrófono y de Accesibilidad.
   EOS
 end
